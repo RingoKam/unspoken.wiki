@@ -1,0 +1,1 @@
+TODO something something chrome inspect devices and connect usb to headset enable debugging mode
